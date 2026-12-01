@@ -172,3 +172,12 @@ The paid back-office collection (invoices, VAT, PDFs, spreadsheets) is at https:
 - [All free zovo VS Code extensions](https://marketplace.visualstudio.com/publishers/zovo) — file viewers, database clients, formatters. Offline, no telemetry, no sign-up.
 - [Full MCP server catalogue](https://theluckystrike.github.io/mcp/) — local-first MCP servers for back-office work: invoices, VAT, PDFs, spreadsheets, payroll.
 - [Hosted no-install MCP endpoints](https://mcp.zovo.one) — paste a URL in Claude / Cursor, nothing to install.
+
+## More MCP Servers and Readiness Check
+
+This server is part of the public MCP directory maintained by MCPStamp and Zovo.
+
+- [Live server page and setup guide](https://www.mcpstamp.com/free-servers/lake-level-mcp/) with hosted endpoint details and examples for this repo.
+- [Free MCP readiness checker](https://www.mcpstamp.com/check/) to score any MCP server for Claude, ChatGPT, and registry submission.
+- [MCP Readiness Audit ($490)](https://www.mcpstamp.com/services/#audit) for teams shipping a production server who want a hands-on security, schema, and store review.
+- [Zovo Pro MCP Bundle ($39 one-time)](https://mcp.zovo.one/buy/bundle?src=gh.lake-level-mcp) with hosted commercial servers and priority endpoints.
